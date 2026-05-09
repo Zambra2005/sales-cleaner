@@ -55,7 +55,7 @@ df["city"] = df["city"].fillna("unknown")
 
 print("\nAFTER CLEANING:")
 print(f"Total rows: {len(df)}")
-
+# 
 print("\n--- CLEANING SUMMARY ---")
 print(f"Rows before cleaning: 45")
 print(f"Rows after cleaning: {len(df)}")
